@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0682-baseball-game](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0682-baseball-game) |
 | [0748-shortest-completing-word](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0748-shortest-completing-word) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [0804-unique-morse-code-words](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0804-unique-morse-code-words) |
 | [0832-flipping-an-image](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0832-flipping-an-image) |
 | [0888-fair-candy-swap](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0888-fair-candy-swap) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0392-is-subsequence) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Greedy
 |  |
@@ -431,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0051-n-queens) |
 | [0093-restore-ip-addresses](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0093-restore-ip-addresses) |
 | [0257-binary-tree-paths](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0257-binary-tree-paths) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 ## Stack
 |  |
 | ------- |
@@ -499,12 +502,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0112-path-sum) |
 | [0463-island-perimeter](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0463-island-perimeter) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0037-sudoku-solver) |
 | [0463-island-perimeter](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0463-island-perimeter) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [0832-flipping-an-image](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -564,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0070-climbing-stairs) |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 ## Geometry
 |  |
 | ------- |
@@ -582,4 +588,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0037-sudoku-solver) |
+## Heuristic Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
+## A* Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 <!---LeetCode Topics End-->
