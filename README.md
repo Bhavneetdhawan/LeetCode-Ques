@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0415-add-strings) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
 | [2469-convert-the-temperature](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2469-convert-the-temperature) |
 | [2591-distribute-money-to-maximum-children](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2591-distribute-money-to-maximum-children) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2769-find-the-maximum-achievable-number) |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0888-fair-candy-swap](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0888-fair-candy-swap) |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Divide and Conquer
 |  |
@@ -606,4 +608,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
