@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2097-valid-arrangement-of-pairs) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2301-match-substring-after-replacement) |
 | [2574-left-and-right-sum-differences](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2574-left-and-right-sum-differences) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1202-smallest-string-with-swaps) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2325-decode-the-message) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3146-permutation-difference-between-two-strings](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3146-permutation-difference-between-two-strings) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2325-decode-the-message) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2942-find-words-containing-character](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2942-find-words-containing-character) |
@@ -486,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0459-repeated-substring-pattern) |
+| [2301-match-substring-after-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2301-match-substring-after-replacement) |
 ## Simulation
 |  |
 | ------- |
