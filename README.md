@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2097-valid-arrangement-of-pairs) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2295-replace-elements-in-an-array) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -552,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [0832-flipping-an-image](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Monotonic Stack
 |  |
