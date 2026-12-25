@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0415-add-strings) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1201-ugly-number-iii) |
 | [2469-convert-the-temperature](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2469-convert-the-temperature) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0832-flipping-an-image) |
 | [1009-complement-of-base-10-integer](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1009-complement-of-base-10-integer) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1992-find-all-groups-of-farmland) |
@@ -564,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [0773-sliding-puzzle](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/0773-sliding-puzzle) |
 | [1202-smallest-string-with-swaps](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
