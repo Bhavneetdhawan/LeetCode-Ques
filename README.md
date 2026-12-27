@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search Tree
 |  |
