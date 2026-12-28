@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/3925-concatenate-array-with-reverse) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -568,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/Bhavneetsin/LeetCode-Ques/tree/master/2574-left-and-right-sum-differences) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bhavneetdhawan/LeetCode-Ques/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Breadth-First Search
 |  |
 | ------- |
